@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Lagoona's Lagoon is a professional Roblox 3D modeling portfolio for clients, collaborators, and investors."
+    />
+    <title>Lagoona's Lagoon | 3D Modeler</title>
+    <link rel="icon" type="image/png" href="logo.png" />
+    <link rel="apple-touch-icon" href="logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" data-reveal>
+      <a class="brand" href="#home" aria-label="Lagoona's Lagoon home">
+        <img src="logo.png" alt="Lagoona's Lagoon logo" />
+        <span>
+          <strong>Lagoona's Lagoon</strong>
+          <small>Roblox 3D Modeler</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <button class="theme-toggle" type="button" aria-label="Toggle dark mode">
+          <span class="sun"></span>
+          <span>Dark Mode</span>
+        </button>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="home">
+        <div class="hero-bg" aria-hidden="true">
+          <canvas id="lagoon-canvas"></canvas>
+        </div>
+        <div class="hero-inner">
+          <div class="hero-copy" data-reveal>
+            <p class="eyebrow">Roblox development-ready 3D modeling</p>
+            <h1>Lagoona's Lagoon</h1>
+            <p class="hero-lede">
+              A trustworthy 3D modeler for Roblox teams that need polished assets,
+              dependable communication, and work that lands cleanly in production.
+            </p>
+            <div class="hero-actions" aria-label="Primary actions">
+              <a class="button primary" href="#contact">Contact Me</a>
+              <a class="button secondary" href="#projects">View Projects</a>
+            </div>
+          </div>
+
+          <div class="hero-mark" data-reveal>
+            <img src="logo.png" alt="Lagoona's Lagoon brand mark" />
+            <div class="availability">
+              <span></span>
+              Available for clients, collaborators, and investors
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow">About</p>
+          <h2>Reliable modeling for ambitious Roblox worlds.</h2>
+        </div>
+        <div class="about-grid">
+          <article class="text-panel" data-reveal>
+            <p>
+              Lagoona's Lagoon creates clean, purposeful 3D assets for Roblox developers
+              who care about presentation, consistency, and trust. The focus is simple:
+              understand the brief, model with care, communicate clearly, and deliver
+              work that is easy for a development team to use.
+            </p>
+            <p>
+              The portfolio is built for teams looking for a modeler who can step into a
+              project with professionalism and get the job done without confusion.
+            </p>
+          </article>
+          <div class="metrics" data-reveal>
+            <div>
+              <strong>01</strong>
+              <span>Roblox-focused workflow</span>
+            </div>
+            <div>
+              <strong>02</strong>
+              <span>Visual-first presentation</span>
+            </div>
+            <div>
+              <strong>03</strong>
+              <span>Client-ready communication</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section projects-section" id="projects">
+        <div class="section-heading split" data-reveal>
+          <div>
+            <p class="eyebrow">Projects</p>
+            <h2>Selected Roblox 3D modeling work.</h2>
+          </div>
+        </div>
+        <div class="project-status" id="project-status" role="status">Loading projects...</div>
+        <div class="project-grid" id="project-grid" aria-live="polite"></div>
+      </section>
+
+      <section class="section experience-section" id="experience">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow">Experience</p>
+          <h2>Built around clarity, trust, and delivery.</h2>
+        </div>
+        <div class="timeline">
+          <article data-reveal>
+            <span>Client Intake</span>
+            <h3>Briefs translated into production-ready direction</h3>
+            <p>Scope, references, style needs, deadlines, and Roblox constraints are clarified before modeling starts.</p>
+          </article>
+          <article data-reveal>
+            <span>Modeling</span>
+            <h3>Purposeful 3D assets with a polished finish</h3>
+            <p>Work is shaped around readability, consistency, and the way players will experience the asset in-game.</p>
+          </article>
+          <article data-reveal>
+            <span>Handoff</span>
+            <h3>Clean communication through completion</h3>
+            <p>Updates stay direct and practical so clients know what is happening and what is ready next.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section skills-section" id="skills">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow">Skills</p>
+          <h2>Focused skills for Roblox teams.</h2>
+        </div>
+        <div class="skill-grid">
+          <span data-reveal>3D Modeling</span>
+          <span data-reveal>Roblox Asset Design</span>
+          <span data-reveal>Clean Visual Presentation</span>
+          <span data-reveal>Client Communication</span>
+          <span data-reveal>Reference Matching</span>
+          <span data-reveal>Reliable Delivery</span>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div class="contact-inner" data-reveal>
+          <p class="eyebrow">Contact</p>
+          <h2>Ready to build something polished?</h2>
+          <p>
+            Reach out for Roblox modeling work, collaborations, or investment conversations.
+          </p>
+          <div class="contact-actions">
+            <a class="button primary" href="mailto:lagoona.3d@gmail.com">lagoona.3d@gmail.com</a>
+            <span class="button secondary">Discord: naanchalant_</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Lagoona's Lagoon</span>
+      <span>Professional Roblox 3D Modeling</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
